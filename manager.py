@@ -3,8 +3,8 @@ from models import Expense
 
 class ExpensesManager:
 
-    def __init__(self):
-        self.expenses = []
+    def __init__(self, expenses=None):
+        self.expenses = expenses if expenses is not None else []
 
     def _next_id(self):
         return max((e.id for e in self.expenses), default=0) + 1

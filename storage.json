@@ -1,0 +1,23 @@
+[
+  {
+    "id": 2,
+    "amount": 1600.0,
+    "category": "food",
+    "description": "shawarma with hussain last week",
+    "date": "2026-12-15"
+  },
+  {
+    "id": 3,
+    "amount": 900.0,
+    "category": "drink",
+    "description": "coffee with hussain",
+    "date": "2026-12-15"
+  },
+  {
+    "id": 4,
+    "amount": 5060.0,
+    "category": "medicin",
+    "description": "doctor appointment ",
+    "date": "2026-12-15"
+  }
+]

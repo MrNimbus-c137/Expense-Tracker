@@ -40,7 +40,7 @@ def main():
                     print('No Expenses yet ')
                 else:
                     for e in expenses:
-                        print(f'{e.id}.1 {e.date}  {e.category}  ${e.amount:.2f}  {e.description}')               
+                        print(f'{e.id} {e.date}  {e.category}  ${e.amount:.2f}  {e.description}')               
             
 
 
@@ -51,7 +51,7 @@ def main():
                      print('no expense to delete')
                 else:
                      for e in expenses:
-                          print(f'{e.id}.1 {e.date}  {e.category}  ${e.amount:.2f}  {e.description}') 
+                          print(f'{e.id} {e.date}  {e.category}  ${e.amount:.2f}  {e.description}') 
                 try:
                     expense_id = int(input('Enter the ID you want to delete: '))
                     delete = manager.delete_expense(expense_id)

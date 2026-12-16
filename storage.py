@@ -22,7 +22,9 @@ def save(expenses, path='storage.json'):
 
 def load(path='storage.json'):
 
-
+    if not Path(path).exists():
+        return []
+    
     results = []
     
     with open(path, 'r') as f:
@@ -36,6 +38,5 @@ def load(path='storage.json'):
             date=date.fromisoformat(item["date"]),
     )
             results.append(expense)
-    if not Path(path).exists():
-        return []
+
     return results

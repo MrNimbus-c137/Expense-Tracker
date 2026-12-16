@@ -43,8 +43,34 @@ The tests cover the expense logic (adding, filtering, deleting, totals, summarie
 
 The code is split into layers: `main.py` handles input and output, `manager.py` holds the logic, and `storage.py` handles files. The logic layer never prints or reads input, which keeps it easy to test.
 
+## Example session
+
+```
+Menu
+1. Add Expense
+2. View Expense
+3. Delete Expense
+4. Monthly Summary
+5. Quit
+Choose an option 1-5: 2
+1. 2026-12-15  food       $12.50  lunch
+2. 2026-12-15  transport  $4.00   bus ride
+3. 2026-12-15  drink      $3.50   coffee
+
+Choose an option 1-5: 4
+Enter the year: 2026
+Enter the month (1-12): 12
+
+Summary for 2026-12
+Total: $20.00
+  food: $12.50
+  transport: $4.00
+  drink: $3.50
+```
+
 ## Future ideas
 
 - Edit expenses
 - Monthly budget with warnings
 - Export to CSV
+  
